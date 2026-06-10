@@ -1,0 +1,86 @@
+
+let dynamicJson = datatable(payload: dynamic)
+[
+    dynamic({ "hosts": [ { "hostname": "host1a", "status": "up" }, { "hostname": "host1b", "status": "down" } ] }),
+    dynamic({ "hosts": [ { "hostname": "host2a", "status": "up" }, { "hostname": "host2b", "status": "up" } ] }),
+    dynamic({ "hosts": [ { "hostname": "host3a", "status": "down" }, { "hostname": "host3b", "status": "down" } ] }),
+    dynamic({ "hosts": [ { "hostname": "host4a", "status": "up" }, { "hostname": "host4b", "status": "down" } ] }),
+    dynamic({ "hosts": [ { "hostname": "host5a", "status": "up" }, { "hostname": "host5b", "status": "up" } ] }),
+    dynamic({ "hosts": [ { "hostname": "host6a", "status": "down" }, { "hostname": "host6b", "status": "up" } ] }),
+    dynamic({ "hosts": [ { "hostname": "host7a", "status": "up" }, { "hostname": "host7b", "status": "down" } ] }),
+    dynamic({ "hosts": [ { "hostname": "host8a", "status": "up" }, { "hostname": "host8b", "status": "up" } ] }),
+    dynamic({ "hosts": [ { "hostname": "host9a", "status": "down" }, { "hostname": "host9b", "status": "down" } ] }),
+    dynamic({ "hosts": [ { "hostname": "host10a", "status": "up" }, { "hostname": "host10b", "status": "up" } ] })
+];
+
+
+
+let jsonAsString = datatable(jsonStr: string)
+[
+'{"hosts":[{"hostname":"host1a","status":"up"},{"hostname":"host1b","status":"down"}]}',
+'{"hosts":[{"hostname":"host2a","status":"up"},{"hostname":"host2b","status":"up"}]}',
+'{"hosts":[{"hostname":"host3a","status":"down"},{"hostname":"host3b","status":"down"}]}',
+'{"hosts":[{"hostname":"host4a","status":"up"},{"hostname":"host4b","status":"down"}]}',
+'{"hosts":[{"hostname":"host5a","status":"up"},{"hostname":"host5b","status":"up"}]}',
+'{"hosts":[{"hostname":"host6a","status":"down"},{"hostname":"host6b","status":"up"}]}',
+'{"hosts":[{"hostname":"host7a","status":"up"},{"hostname":"host7b","status":"down"}]}',
+'{"hosts":[{"hostname":"host8a","status":"up"},{"hostname":"host8b","status":"up"}]}',
+'{"hosts":[{"hostname":"host9a","status":"down"},{"hostname":"host9b","status":"down"}]}',
+'{"hosts":[{"hostname":"host10a","status":"up"},{"hostname":"host10b","status":"up"}]}'
+];
+
+
+let jsonArrayAsString = datatable(jsonStr: string)
+[
+'[{"hostname":"host1a","status":"up"},{"hostname":"host1b","status":"down"}]',
+'[{"hostname":"host2a","status":"up"},{"hostname":"host2b","status":"up"}]',
+'[{"hostname":"host3a","status":"down"},{"hostname":"host3b","status":"down"}]',
+'[{"hostname":"host4a","status":"up"},{"hostname":"host4b","status":"down"}]',
+'[{"hostname":"host5a","status":"up"},{"hostname":"host5b","status":"up"}]',
+'[{"hostname":"host6a","status":"down"},{"hostname":"host6b","status":"up"}]',
+'[{"hostname":"host7a","status":"up"},{"hostname":"host7b","status":"down"}]',
+'[{"hostname":"host8a","status":"up"},{"hostname":"host8b","status":"up"}]',
+'[{"hostname":"host9a","status":"down"},{"hostname":"host9b","status":"down"}]',
+'[{"hostname":"host10a","status":"up"},{"hostname":"host10b","status":"up"}]'
+];
+
+
+datatable(record:dynamic)
+[
+    dynamic({
+        "id": 1,
+        "items": [
+            {"hostname": "I7ON-MACHINE", "sha256": "abc"},
+            {"hostname": "PC-02", "sha256": "def"}
+        ]
+    })
+]
+
+
+
+let hostOwners = datatable(hostOnewer: string)
+[
+'{"hostname":"host1","owner":"teamA"}',
+'{"hostname":"host2","owner":"teamB"}',
+'{"hostname":"host3","owner":"teamC"}',
+'{"hostname":"host4","owner":"teamA"}',
+'{"hostname":"host5","owner":"teamB"}',
+'{"hostname":"host6","owner":"teamC"}',
+'{"hostname":"host7","owner":"teamA"}',
+'{"hostname":"host8","owner":"teamB"}',
+'{"hostname":"host9","owner":"teamC"}',
+'{"hostname":"host10","owner":"teamA"}'
+];
+let hostStatuses = datatable(hostsStatus: string)
+[
+'[{"hostname":"host1","status":"up"},{"hostname":"host1b","status":"down"}]',
+'[{"hostname":"host2","status":"up"},{"hostname":"host2b","status":"up"}]',
+'[{"hostname":"host3","status":"down"},{"hostname":"host3b","status":"down"}]',
+'[{"hostname":"host4","status":"up"},{"hostname":"host4b","status":"down"}]',
+'[{"hostname":"host5","status":"up"},{"hostname":"host5b","status":"up"}]',
+'[{"hostname":"host6","status":"down"},{"hostname":"host6b","status":"up"}]',
+'[{"hostname":"host7","status":"up"},{"hostname":"host7b","status":"down"}]',
+'[{"hostname":"host8","status":"up"},{"hostname":"host8b","status":"up"}]',
+'[{"hostname":"host9","status":"down"},{"hostname":"host9b","status":"down"}]',
+'[{"hostname":"host10","status":"up"},{"hostname":"host10b","status":"up"}]'
+];

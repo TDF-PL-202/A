@@ -1,0 +1,12 @@
+let messages = datatable(Message: string )[
+"Login, TimeElapsed:134 ms",
+"FileUpload, TimeElapsed:278 ms",
+"QueryRun, TimeElapsed:56 ms",
+"CacheUpdate, TimeElapsed:412 ms",
+"Logout, TimeElapsed:39 ms",
+"DataSync, TimeElapsed:305 ms",
+"ApiCall, TimeElapsed:167 ms",
+"SessionCreate, TimeElapsed:92 ms",
+"ReportBuild, TimeElapsed:721 ms",
+"ErrorHandle, TimeElapsed:48 ms"
+];
